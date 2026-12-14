@@ -1,0 +1,6 @@
+"Designator","Comment","Footprint","JLCPCB Part #"
+"C1","100 nF","Capacitor_SMD:C_0402_1005Metric","C1525"
+"C2","4,7 µF","Capacitor_SMD:C_0402_1005Metric","C23733"
+"R1,R2","3,3 kΩ","Resistor_SMD:R_0402_1005Metric","C25890"
+"R3,R4","10 kΩ","Resistor_SMD:R_0402_1005Metric","C25744"
+"U1","VL53L4CDV0DH/1","Sensor_Distance:ST_VL53L1x","C3178291"
